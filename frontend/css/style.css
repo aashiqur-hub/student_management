@@ -1,0 +1,139 @@
+
+body {
+    min-height: 100vh;
+    background: #f4f7fb;
+    color: #17243a;
+}
+
+.app-navbar {
+    background: #172b4d;
+    box-shadow: 0 2px 12px rgb(23 43 77 / 12%);
+}
+
+.brand-accent {
+    color: #8db4ff;
+}
+
+.page-heading {
+    padding: 1.25rem 0 .5rem;
+}
+
+.eyebrow {
+    color: #6681a6;
+    font-size: .72rem;
+    font-weight: 700;
+    letter-spacing: .12em;
+}
+
+.app-card {
+    border: 1px solid #e6ebf2;
+    border-radius: 1rem;
+    box-shadow: 0 8px 28px rgb(35 55 80 / 5%);
+}
+
+.form-icon {
+    display: grid;
+    width: 2.5rem;
+    height: 2.5rem;
+    place-items: center;
+    border-radius: .75rem;
+    background: #eaf1ff;
+    color: #315fbd;
+    font-size: 1.5rem;
+}
+
+.form-label {
+    color: #35445c;
+    font-size: .9rem;
+    font-weight: 600;
+}
+
+.form-control {
+    min-height: 2.8rem;
+    border-color: #dce3ed;
+}
+
+.form-control:focus {
+    border-color: #85a9ed;
+    box-shadow: 0 0 0 .2rem rgb(49 95 189 / 12%);
+}
+
+.btn-primary {
+    border-color: #315fbd;
+    background: #315fbd;
+}
+
+.btn-primary:hover {
+    border-color: #254c9d;
+    background: #254c9d;
+}
+
+.directory-note {
+    display: flex;
+    align-items: center;
+    gap: .6rem;
+    padding: 0 .25rem;
+    color: #718096;
+    font-size: .85rem;
+}
+
+.note-dot {
+    width: .5rem;
+    height: .5rem;
+    border-radius: 50%;
+    background: #32a879;
+}
+
+.directory-header {
+    min-height: 6rem;
+}
+
+.student-count {
+    padding: .4rem .7rem;
+    border-radius: 2rem;
+    background: #edf3ff;
+    color: #315fbd;
+    font-size: .82rem;
+    font-weight: 600;
+}
+
+.table thead th {
+    padding: .85rem 1rem;
+    background: #f7f9fc;
+    color: #6a7890;
+    font-size: .75rem;
+    font-weight: 700;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+}
+
+.table tbody td {
+    padding: 1rem;
+    border-color: #edf0f5;
+}
+
+.student-name {
+    color: #25344d;
+    font-weight: 600;
+}
+
+.empty-state {
+    padding: 2.5rem 1rem !important;
+    color: #8290a5;
+    text-align: center;
+}
+
+.action-btn {
+    min-width: 4.25rem;
+}
+
+@media (max-width: 575.98px) {
+    .directory-header {
+        align-items: flex-start !important;
+    }
+
+    .table thead th,
+    .table tbody td {
+        padding: .75rem;
+    }
+}
