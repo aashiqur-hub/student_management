@@ -27,7 +27,7 @@ app.use((req, res, next) => {
 });
 
 app.use(express.json());
-app.use(express.static(path.join(__dirname, "public")));
+app.use(express.static(path.join(__dirname, "..", "frontend")));
 
 // Connect to MongoDB
 mongoose.connect("mongodb://127.0.0.1:27017/college")
